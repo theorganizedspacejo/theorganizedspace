@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Organized Space | Professional Home Organizing</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Montserrat:wght@300;400&display=swap" rel="stylesheet">
+
+<style>
+    :root {
+        --primary-color: #5d5d5a; /* لون الخط الأساسي */
+        --accent-color: #8a9a8f;  /* لون الزر الأخضر الهادئ */
+        --bg-color: #f9f9f7;      /* لون الخلفية الكريمي */
+        --white: #ffffff;
+    }
+
+    body {
+        font-family: 'Montserrat', sans-serif;
+        margin: 0;
+        background-color: var(--bg-color);
+        color: var(--primary-color);
+        line-height: 1.6;
+    }
+
+    .container {
+        width: 90%;
+        max-width: 800px;
+        margin: auto;
+        text-align: center;
+        padding-bottom: 50px;
+    }
+
+    header {
+        padding: 60px 0 30px;
+    }
+
+    .logo {
+        max-width: 250px;
+        height: auto;
+        margin-bottom: 20px;
+    }
+
+    h1 {
+        font-family: 'Cinzel', serif;
+        font-weight: 400;
+        font-size: 2.2rem;
+        letter-spacing: 4px;
+        margin-bottom: 5px;
+        text-transform: uppercase;
+    }
+
+    .slogan {
+        font-family: 'Montserrat', sans-serif;
+        font-weight: 300;
+        letter-spacing: 2px;
+        font-size: 0.9rem;
+        color: #888;
+        margin-bottom: 40px;
+    }
+
+    .section {
+        margin: 40px 0;
+        padding: 20px;
+    }
+
+    .price-box {
+        background: var(--white);
+        padding: 40px;
+        border-radius: 2px; /* زوايا حادة لتعطي طابعاً رسمياً */
+        box-shadow: 0 10px 30px rgba(0,0,0,0.03);
+        border: 1px solid #eee;
+    }
+
+    .price-box h2 {
+        font-family: 'Cinzel', serif;
+        letter-spacing: 2px;
+        font-size: 1.5rem;
+    }
+
+    .price-tag {
+        font-size: 1.8rem;
+        color: var(--primary-color);
+        margin: 15px 0;
+        display: block;
+    }
+
+    form {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        background: var(--white);
+        padding: 40px;
+        border: 1px solid #eee;
+    }
+
+    input, textarea {
+        padding: 15px;
+        border: 1px solid #e0e0e0;
+        font-family: 'Montserrat', sans-serif;
+        outline: none;
+        transition: 0.3s;
+    }
+
+    input:focus, textarea:focus {
+        border-color: var(--accent-color);
+    }
+
+    button {
+        background-color: var(--primary-color);
+        color: var(--white);
+        padding: 18px;
+        border: none;
+        font-family: 'Cinzel', serif;
+        letter-spacing: 2px;
+        cursor: pointer;
+        transition: 0.4s;
+        font-size: 1rem;
+    }
+
+    button:hover {
+        background-color: var(--accent-color);
+        letter-spacing: 4px;
+    }
+
+    footer {
+        margin-top: 60px;
+        padding: 30px;
+        font-size: 12px;
+        letter-spacing: 1px;
+        color: #bbb;
+        text-transform: uppercase;
+    }
+
+    /* تحسين شكل الموبايل */
+    @media (max-width: 600px) {
+        h1 { font-size: 1.6rem; }
+        .price-box, form { padding: 20px; }
+    }
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<header>
+    <img src="logo.png" alt="The Organized Space" class="logo">
+</header>
+
+<div class="section">
+    <h1>The Organized Space</h1>
+    <p class="slogan">Organized Space, Inspired Life</p>
+</div>
+
+<div class="section price-box">
+    <h2>Investment</h2>
+    <span class="price-tag">Starting from <strong>40 JOD</strong> / hour</span>
+    <p style="font-weight: 300;">Tailored organizational systems designed for your specific lifestyle and home needs.</p>
+</div>
+
+<div class="section">
+    <h2 style="font-family: 'Cinzel'; letter-spacing: 2px;">Book A Session</h2>
+    <p style="font-size: 0.9rem; margin-bottom: 20px;">Take the first step towards a clutter-free home.</p>
+
+    <form action="mailto:your-email@example.com" method="post" enctype="text/plain">
+        <input type="text" name="Name" placeholder="Full Name" required>
+        <input type="tel" name="Phone" placeholder="Phone Number (WhatsApp preferred)" required>
+        <input type="date" name="Preferred Date" required title="Preferred Date">
+        <textarea name="Details" rows="4" placeholder="Which area would you like to organize? (e.g. Kitchen, Closet, Office)"></textarea>
+
+        <button type="submit">Send Request</button>
+    </form>
+</div>
+
+<footer>
+    © 2026 THE ORGANIZED SPACE | AMMAN, JORDAN
+</footer>
+
+</div>
+
+</body>
+</html>
